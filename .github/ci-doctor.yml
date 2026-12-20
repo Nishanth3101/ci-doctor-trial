@@ -1,2 +1,2 @@
 disable:
-  - no-docs-path-filters
+  - no-docs-path-filter
