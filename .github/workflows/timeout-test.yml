@@ -1,8 +1,0 @@
-name: Timeout test
-on: workflow_dispatch
-jobs:
-  build:
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
-    steps:
-      - run: sleep 20
