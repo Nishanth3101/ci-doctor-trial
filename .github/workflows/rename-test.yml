@@ -1,0 +1,12 @@
+# Temporary: live test of CI Doctor's duplicate-runs check.
+name: Rename test
+on: [push, pull_request]
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: echo "duplicate-runs test"
